@@ -1,0 +1,48 @@
+# ==========================================
+# Dhevia Platform - Root .gitignore
+# ==========================================
+
+# 1. AWS Keys & Credentials (CRITICAL SECURITY)
+*.pem
+*.pub
+*.key
+*.cer
+*.crt
+id_rsa*
+*.env
+*.env.*
+!.env.example
+
+# 2. Archive Files & Zips
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# 3. Backend Build & Output
+EventManagementProject/target/
+**/target/
+*.jar
+*.war
+*.class
+
+# 4. Frontend Build & Node Modules
+frontend/node_modules/
+**/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+*.local
+
+# 5. IDE & System Files
+.vscode/
+.metadata/
+.idea/
+*.iml
+.project
+.classpath
+.factorypath
+.settings/
+.DS_Store
+Thumbs.db
+*.log
